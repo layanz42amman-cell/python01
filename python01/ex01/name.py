@@ -1,6 +1,6 @@
 
-first_name = "Arthur"
-last_name = "Dent"
+first_name = "Layan"
+last_name = "yaseen"
 
 whole_name = first_name + " " + last_name
 
